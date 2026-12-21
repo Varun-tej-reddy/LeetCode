@@ -1,8 +1,8 @@
 class Solution {
     public static int house(int i, int[] nums, int[] dp){
         if(i == 0) return nums[0];
-        if(i == 1) return Math.max(nums[0], nums[1]);
-        
+        if(i < 0) return 0;
+
         if(dp[i] != -1)return dp[i];
 
         int left = nums[i] + house(i-2,nums,dp);
