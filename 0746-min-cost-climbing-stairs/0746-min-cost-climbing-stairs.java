@@ -34,8 +34,8 @@ class Solution {
     }
 
     public int minCostClimbingStairs(int[] cost) {
-        int[] dp = new int[cost.length];
-        Arrays.fill(dp, -1);
+        //int[] dp = new int[cost.length];
+        //Arrays.fill(dp, -1);
         //return Math.min(jump(0,cost.length,cost,dp),jump(1,cost.length,cost,dp));
         //return tab_jump(cost);
         return space_jump(cost);
