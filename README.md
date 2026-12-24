@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0202-happy-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0204-count-primes) |
+| [0509-fibonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -147,11 +148,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0198-house-robber) |
+| [0509-fibonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0509-fibonacci-number) |
 | [0983-minimum-cost-for-tickets](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0983-minimum-cost-for-tickets) |
 | [1137-n-th-tribonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0070-climbing-stairs) |
+| [0509-fibonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1137-n-th-tribonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
