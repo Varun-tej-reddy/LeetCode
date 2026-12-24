@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0414-third-maximum-number) |
 | [0704-binary-search](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0704-binary-search) |
+| [0746-min-cost-climbing-stairs](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0983-minimum-cost-for-tickets](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0983-minimum-cost-for-tickets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0983-minimum-cost-for-tickets](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0983-minimum-cost-for-tickets) |
 | [1137-n-th-tribonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
