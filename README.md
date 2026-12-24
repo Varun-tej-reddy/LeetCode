@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0204-count-primes) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1137-n-th-tribonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Two Pointers
 |  |
@@ -145,4 +146,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0198-house-robber](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0198-house-robber) |
 | [0983-minimum-cost-for-tickets](https://github.com/Varun-tej-reddy/LeetCode/tree/master/0983-minimum-cost-for-tickets) |
+| [1137-n-th-tribonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1137-n-th-tribonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [1137-n-th-tribonacci-number](https://github.com/Varun-tej-reddy/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
